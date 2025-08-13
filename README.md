@@ -1,2 +1,92 @@
-# winruncommands
-Windows Run Commands for Productivity
+# 🗂️ Windows Tools & Utilities Reference
+
+A categorized list of commonly used Windows folders, tools, and commands for quick access, troubleshooting, and optimization.
+
+---
+
+## 📁 File & Folder Use
+
+| Command/Path     | Description                     |
+|------------------|---------------------------------|
+| `explorer`       | Opens File Explorer             |
+| `%userprofile%`  | User's profile directory        |
+| `%appdata%`      | AppData\Roaming folder          |
+| `.`              | Current directory               |
+| `..`             | Parent directory                |
+| `recent`         | Recent files folder             |
+
+---
+
+## 🛠️ Utility Tools
+
+| Tool             | Description                     |
+|------------------|---------------------------------|
+| `notepad`        | Basic text editor               |
+| `write`          | WordPad                         |
+| `mspaint` / `pbrush` | Microsoft Paint            |
+| `calc`           | Calculator                      |
+| `snippingtool`   | Snipping Tool (screenshots)     |
+| `osk`            | On-Screen Keyboard              |
+
+---
+
+## 🖥️ System Check & Specification
+
+| Command          | Function                         |
+|------------------|----------------------------------|
+| `dxdiag`         | DirectX Diagnostic Tool          |
+| `msinfo32`       | System Information               |
+| `winver`         | Windows Version                  |
+| `cmd`            | Command Prompt                   |
+| `powershell`     | Windows PowerShell               |
+
+---
+
+## 🧹 Cleanup & Performance Boost
+
+| Tool/Path        | Purpose                          |
+|------------------|----------------------------------|
+| `cleanmgr`       | Disk Cleanup Utility             |
+| `%temp%` / `temp`| Temporary files folder           |
+| `prefetch`       | Prefetched files cache           |
+| `msconfig`       | System Configuration Utility     |
+| `scandisk`       | Disk error checker               |
+| `defrag`         | Disk defragmenter                |
+
+---
+
+## ⚙️ Settings & Utility
+
+| Tool             | Description                      |
+|------------------|----------------------------------|
+| `control`        | Control Panel                    |
+| `appwiz.cpl`     | Programs & Features              |
+| `services.msc`   | Windows Services Manager         |
+| `taskmgr`        | Task Manager                     |
+| `sysedit`        | System Configuration Editor      |
+| `regedit`        | Registry Editor                  |
+| `cliconfg`       | SQL Server/ODBC Config Tool      |
+| `mobsync`        | Offline Files Manager            |
+| `sfc`            | System File Checker              |
+| `hwinfo` / `hwinfo /ui` | Hardware Info Tool        |
+
+---
+
+## 🌐 Network & Browser
+
+| Tool/Command       | Description                    |
+|--------------------|--------------------------------|
+| `ncpa.cpl`         | Network Connections            |
+| `inetcpl.cpl`      | Internet Properties            |
+| `ping google.com` | Test internet connectivity      |
+| `ftp`              | File Transfer Protocol         |
+| `chrome`           | Open Google Chrome             |
+
+---
+
+## 🛠️ Fix: Taskbar Icons Not Showing
+
+To fix missing taskbar icons in Windows:
+
+### 📂 Registry Path
+
