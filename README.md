@@ -90,3 +90,24 @@ To fix missing taskbar icons in Windows:
 
 ### 📂 Registry Path
 
+```bash
+Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell\Update\Packages
+```
+
+### 📝 Steps
+
+1. Open Registry Editor (`regedit`)
+2. Navigate to the path above
+3. Right-click in the right pane > **New > DWORD (32-bit) Value**
+4. Set the name to: `UndockingDisabled`
+5. Right-click the value > **Modify**
+6. Set:
+   - **Base:** Decimal  
+   - **Value:** `1`
+7. **Restart your computer**
+
+---
+
+> ✅ Use these tools responsibly and always back up the registry before making changes.
+
+
